@@ -2,7 +2,7 @@
 ## 🚀 C Projects
 
 
-
+[life Game](https://github.com/LuisFilipePires/life-game/tree/main?tab=readme-ov-file) The Game of Life, is a cellular automaton that simulates how simple rules can create complex behavior
 
 
 
